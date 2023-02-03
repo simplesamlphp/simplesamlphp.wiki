@@ -1,8 +1,3 @@
-# Configuration
-Change configuration option 
-<br>from: `'language.i18n.backend' => 'SimpleSAMLphp',`
-<br>to: `'language.i18n.backend' => 'gettext/gettext',`
-
 # Major change in translation domain
 With the old system, there was lots of translation dictionaries, sometimes several per module. Each dictionary contained all languages. With a gettext-style system, that will be turned on its head: there'll be one file per language per domain, and much fewer domains. Each language will have its own file in `locales`.
  
@@ -15,8 +10,9 @@ The old `{module:subdomain:tag}`-style will work for 1.15 but one of the big job
 In the template a translation can be done in different ways. 
 
 ### 1. Tag:
-* Inline: ` {% trans 'Short string' %}`
-* Expanded `{% trans %}Long untranslated string{% endtrans %}` 
+Used for static blocks of text. The %var% notation of placeholders is required when translating using the tag.
+* With predefined 'name' variable: `{% trans %}Hello %name%{% endtrans %}`
+* Setting the variable inline: `{% trans with {'%name%': 'Marko'}%}Hello %name%{% endtrans %}` 
 
 ### 2. Filter:
 * Used for strings: `{{ 'Untranslated string'|trans }}`
