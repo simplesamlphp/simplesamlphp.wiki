@@ -48,6 +48,9 @@ Do the same for:
 
 Update the release date in _docs/simplesamlphp-changelog.md_ in the **master** branch and in the appropriate **branch** corresponding with this major version.
 
+Set the version in the composer.json file:
+`% composer config version X.Y.Z`
+
 5. Now you have to commit the change and push it to the repository:
 
 ```
@@ -69,11 +72,11 @@ If this is a _pre-release_, remember to use the `vX.Y.0-rcN` syntax for the vers
 
 7. If this is a new major version, remember to **update the website** to point the _stable_ link to this new version.
 
-8. Now you are ready to build a new release. Go back to the SimpleSAMLphp directory and run:
+8. Now you are ready to build a new release. This is done automatically by pushing the tag:
 
-`% bin/build-release.sh X.Y.Z`
+`% git push --tags`
 
-This will leave a _tar.gz_ package in `/tmp/` and prints a SHA256 hash to the screen.
+This will leave a _tar.gz_ package in Github Actions and prints a SHA256 hash to the screen in the last step of the workflow.
 
 10. Upload the package to github. Go to the project page and proceed to [releases](https://github.com/simplesamlphp/simplesamlphp/releases). There you can edit releases associated with tags. Edit the tag you just created, give it a proper name and description as with the other releases there, **including the digest** (remember to follow the _SHA256 checksum: \`digest\`_ format), and attach the package. The website will be updated automatically.
 
