@@ -70,7 +70,7 @@ After you are done, make sure you push the tag to the repository:
 
 If this is a _pre-release_, remember to use the `vX.Y.0-rcN` syntax for the version number.
 
-7. If this is a new major version, remember to **update the website** to point the _stable_ link to this new version.
+7. If this is a new major version (i.e. `x.y.0`, the first of a new `x.y` series) update `mk_docs.py` in the `simplesamlphp/docs` repo to add this new version in the list of versions for which docs are built on the website. After pushing it the website will be updated automatically.
 
 8. Now you are ready to build a new release. This is done automatically by pushing the tag:
 
