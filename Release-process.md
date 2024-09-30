@@ -81,3 +81,5 @@ This will leave a _tar.gz_ package in Github Actions and prints a SHA256 hash to
 10. Upload the package to github. Go to the project page and proceed to [releases](https://github.com/simplesamlphp/simplesamlphp/releases). There you can edit releases associated with tags. Edit the tag you just created, give it a proper name and description as with the other releases there, **including the digest** (remember to follow the _SHA256 checksum: \`digest\`_ format), and attach the package. The website will be updated automatically.
 
 11. Make an announcement to the simplesamlphp and simplesamlphp-announce mailing lists.
+
+12. Visit the github actions page for simplesamlphp.github.io and refresh the docs to make sure the latest release is shown on the main and download pages. Trigger the [workflow here](https://github.com/simplesamlphp/simplesamlphp.github.io/actions/workflows/github-pages.yml).
