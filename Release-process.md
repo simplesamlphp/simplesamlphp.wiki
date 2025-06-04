@@ -49,7 +49,7 @@ Do the same for:
 Update the release date in _docs/simplesamlphp-changelog.md_ in the **master** branch and in the appropriate **branch** corresponding with this major version.
 
 Set the version in the composer.json file:
-`% composer config version X.Y.Z`
+`% composer config version vX.Y.Z`
 
 5. Now you have to commit the change and push it to the repository:
 
