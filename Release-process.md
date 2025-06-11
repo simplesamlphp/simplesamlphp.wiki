@@ -76,7 +76,7 @@ If this is a _pre-release_, remember to use the `vX.Y.0-rcN` syntax for the vers
 
 `% git push --tags`
 
-This will leave a _tar.gz_ package in Github Actions and prints a SHA256 hash to the screen in the last step of the workflow.
+This will leave zip containing the _tar.gz_ packages in Github Actions and prints a SHA256 hash to the screen in the last step of the workflow.
 
 10. Upload the package to github. Go to the project page and proceed to [releases](https://github.com/simplesamlphp/simplesamlphp/releases). There you can edit releases associated with tags. Edit the tag you just created, give it a proper name and description as with the other releases there, **including the digest** (remember to follow the _SHA256 checksum: \`digest\`_ format), and attach the package. The website will be updated automatically.
 
