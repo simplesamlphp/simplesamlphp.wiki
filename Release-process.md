@@ -84,6 +84,9 @@ FIXME: I think a `composer update` of sorts might be needed here?
 5. Now you have to commit the change and push it to the repository:
 
 ```
+% git add composer.json composer.lock docs/simplesamlphp-changelog.md extra/simplesamlphp.spec src/SimpleSAML/Configuration.php
+% git status
+
 % git commit -m "Setting version number to X.Y"
 % git push origin
 ```
