@@ -88,6 +88,8 @@ FIXME: I think a `composer update` of sorts might be needed here?
 % git push origin
 ```
 
+At this stage you should cool your heals and make sure that the CI system is happy with the push. Just in case something in composer is not happy for example you want to avoid making tags until it is all green from CI.
+
 6. Create a new tag with the version number, named `vX.Y.Z`. If you are releasing a _pre-release_, use `v.X.Y.0-rcN`. To create a new stable release from the latest stable version (the branch you just checked out), not the _master_.
 
 `% git tag -s -a vX.Y.Z -m 'Releasing version X.Y.Z'`
