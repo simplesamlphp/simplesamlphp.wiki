@@ -34,7 +34,34 @@ If you are releasing a **minor version** (e.g.: X.Y.Z), then proceed to the next
 % git pull origin simplesamlphp-X.Y
 ```
 
-4. Write the version in the code. Edit the `src/SimpleSAML/Configuration.php` file and set the new **version number**:
+4a. One edit performs changes to the simplesamlphp-changelog.md in both master and the branch you are intending to release from
+
+Update the release date in _docs/simplesamlphp-changelog.md_ in the **master** branch and in the appropriate **branch** corresponding with this major version.
+
+The below work flow updates the changelog for the **feature branch** first, then ports those updates to **master**, and then returns to the **feature branch** for the next step in the release.
+
+```
+% git checkout simplesamlphp-X.Y
+% git pull origin simplesamlphp-X.Y
+% editor docs/simplesamlphp-changelog.md
+## copy updates here to clipboard.
+% git add docs/simplesamlphp-changelog.md
+% git commit -m "update changelog"
+
+% git checkout master
+% editor docs/simplesamlphp-changelog.md
+## either cherry-pick the update from above or
+## paste updates here and integrate them into the changelog.
+% git add docs/simplesamlphp-changelog.md
+% git commit -m "update changelog"
+
+% git checkout simplesamlphp-X.Y
+% git pull origin simplesamlphp-X.Y
+```
+
+
+
+4b. Write the version in the code. Edit the `src/SimpleSAML/Configuration.php` file and set the new **version number**:
 
 `% vim src/SimpleSAML/Configuration.php`
 ```php
@@ -48,8 +75,6 @@ Please note this version number should be something like 0.0.x for major version
 
 Do the same for:
 * The RPM specfile in `extra/simplesamlphp.spec`.
-
-Update the release date in _docs/simplesamlphp-changelog.md_ in the **master** branch and in the appropriate **branch** corresponding with this major version.
 
 Set the version in the composer.json file:
 `% composer config version vX.Y.Z`
