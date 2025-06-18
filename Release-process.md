@@ -12,7 +12,7 @@ or update an existing one:
 
 ```
 % git fetch origin
-% git pull master
+% git pull origin master
 ```
 
 2. If you are releasing a **major version** (e.g.: X.Y), then you need to create a _new branch_ first:
