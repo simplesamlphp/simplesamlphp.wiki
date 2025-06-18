@@ -79,7 +79,7 @@ Do the same for:
 Set the version in the composer.json file:
 `% composer config version vX.Y.Z`
 
-FIXME: I think a `composer update` of sorts might be needed here?
+A `composer update` run should not be needed here. The `composer.lock` should already be updated.
 
 5. Now you have to commit the change and push it to the repository:
 
