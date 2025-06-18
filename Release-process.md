@@ -117,5 +117,8 @@ This will leave zip containing the _tar.gz_ packages in Github Actions and print
 
 11. Visit the github actions page for simplesamlphp.github.io and refresh the docs to make sure the latest release is shown on the main and download pages. Trigger the [workflow here](https://github.com/simplesamlphp/simplesamlphp.github.io/actions/workflows/github-pages.yml).
 
-12. Make an announcement to the simplesamlphp and simplesamlphp-announce mailing lists.
+12. If the docs/X.Y changelog file has not been updated by step 11 then you can trigger a rebuild of that with the 
+[workflow here](https://github.com/simplesamlphp/docs/actions/workflows/mk_docs.yml).
+
+13. Make an announcement to the simplesamlphp and simplesamlphp-announce mailing lists.
 
