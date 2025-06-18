@@ -29,8 +29,10 @@ If you are releasing a **minor version** (e.g.: X.Y.Z), then proceed to the next
 
 3. Make sure you are in the appropriate branch corresponding to the latest major version:
 
-`% git checkout simplesamlphp-X.Y`
-`% git pull origin simplesamlphp-X.Y`
+```
+% git checkout simplesamlphp-X.Y
+% git pull origin simplesamlphp-X.Y
+```
 
 4. Write the version in the code. Edit the `src/SimpleSAML/Configuration.php` file and set the new **version number**:
 
